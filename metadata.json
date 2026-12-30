@@ -1,0 +1,6 @@
+{
+  "name": "BGS Chronicles Development Archive",
+  "description": "BGS Chroniclesの開発史を実際の過去コミットから保存・閲覧・比較する運営者個人向けデジタル資料館。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,1348 @@
+[
+  {
+    "id": "f96301ce",
+    "sha": "f96301ce0e803dddd992ccec088712db256cd071",
+    "dateJst": "2026-05-25 18:37:58",
+    "dateUtc": "2026-05-25T09:37:58Z",
+    "author": "teruluce07-cmd",
+    "commitMessage": "Create index.html",
+    "totalRepoFiles": 1,
+    "archivedFiles": 1,
+    "htmlCount": 1,
+    "cssCount": 0,
+    "jsCount": 0,
+    "imgCount": 0,
+    "totalSizeBytes": 4729,
+    "pageTitle": "teru_luce_ Links",
+    "bgColor": "radial-gradient(#1a2a6c → #b21f1f → #fdbb2d)",
+    "fonts": [],
+    "features": [],
+    "missingAssets": [
+      {
+        "page": "index.html",
+        "ref": "icon.jpg"
+      }
+    ],
+    "externalHosts": [],
+    "trackerHits": [],
+    "pages": [
+      {
+        "path": "index.html",
+        "title": "teru_luce_ Links"
+      }
+    ]
+  },
+  {
+    "id": "e5e5fe00",
+    "sha": "e5e5fe00e897be02db00c4bda50e8231fbd6553a",
+    "dateJst": "2026-05-25 18:59:37",
+    "dateUtc": "2026-05-25T09:59:37Z",
+    "author": "teruluce07-cmd",
+    "commitMessage": "Update index.html",
+    "totalRepoFiles": 2,
+    "archivedFiles": 2,
+    "htmlCount": 1,
+    "cssCount": 0,
+    "jsCount": 0,
+    "imgCount": 1,
+    "totalSizeBytes": 79695,
+    "pageTitle": "teru_luce_ | The Magical Portfolio",
+    "bgColor": "radial-gradient(#1a2a6c → #b21f1f → #fdbb2d)",
+    "fonts": [
+      "Cinzel",
+      "Noto Serif JP",
+      "Outfit"
+    ],
+    "features": [
+      "magic_dust"
+    ],
+    "missingAssets": [],
+    "externalHosts": [],
+    "trackerHits": [],
+    "pages": [
+      {
+        "path": "index.html",
+        "title": "teru_luce_ | The Magical Portfolio"
+      }
+    ]
+  },
+  {
+    "id": "ddb0a807",
+    "sha": "ddb0a807a4b511978094fa409448ef1b4d53a877",
+    "dateJst": "2026-05-26 00:11:11",
+    "dateUtc": "2026-05-25T15:11:11Z",
+    "author": "teruluce07-cmd",
+    "commitMessage": "Update index.html",
+    "totalRepoFiles": 5,
+    "archivedFiles": 5,
+    "htmlCount": 1,
+    "cssCount": 0,
+    "jsCount": 0,
+    "imgCount": 4,
+    "totalSizeBytes": 8620540,
+    "pageTitle": "teru_luce_ | Photography",
+    "bgColor": "#F4F1EB",
+    "fonts": [
+      "Cormorant Garamond",
+      "Noto Serif JP",
+      "Montserrat"
+    ],
+    "features": [
+      "dark_or_curse_mode",
+      "paper_wrinkle"
+    ],
+    "missingAssets": [],
+    "externalHosts": [],
+    "trackerHits": [],
+    "pages": [
+      {
+        "path": "index.html",
+        "title": "teru_luce_ | Photography"
+      }
+    ]
+  },
+  {
+    "id": "b29d4040",
+    "sha": "b29d4040bad48b92d6ce75de52aae5b0fb40f753",
+    "dateJst": "2026-05-26 00:22:46",
+    "dateUtc": "2026-05-25T15:22:46Z",
+    "author": "teruluce07-cmd",
+    "commitMessage": "Create bgs-tot.html",
+    "totalRepoFiles": 6,
+    "archivedFiles": 6,
+    "htmlCount": 2,
+    "cssCount": 0,
+    "jsCount": 0,
+    "imgCount": 4,
+    "totalSizeBytes": 8628817,
+    "pageTitle": "teru_luce_ | Photography",
+    "bgColor": "#F4F1EB",
+    "fonts": [
+      "Cormorant Garamond",
+      "Noto Serif JP",
+      "Montserrat"
+    ],
+    "features": [
+      "paper_wrinkle",
+      "dark_or_curse_mode"
+    ],
+    "missingAssets": [],
+    "externalHosts": [],
+    "trackerHits": [],
+    "pages": [
+      {
+        "path": "index.html",
+        "title": "teru_luce_ | Photography"
+      },
+      {
+        "path": "bgs-tot.html",
+        "title": "BGS: Tower of Terror | teru_luce_"
+      }
+    ]
+  },
+  {
+    "id": "160833bd",
+    "sha": "160833bdae1ff7f393bae07421ac0d72a4dc70f4",
+    "dateJst": "2026-05-26 08:33:01",
+    "dateUtc": "2026-05-25T23:33:01Z",
+    "author": "teruluce07-cmd",
+    "commitMessage": "Update index.html",
+    "totalRepoFiles": 10,
+    "archivedFiles": 10,
+    "htmlCount": 4,
+    "cssCount": 0,
+    "jsCount": 0,
+    "imgCount": 6,
+    "totalSizeBytes": 12163333,
+    "pageTitle": "TDS BGS & Photography | HOME",
+    "bgColor": "#E2D7C5",
+    "fonts": [
+      "Cormorant Garamond",
+      "Noto Serif JP",
+      "Montserrat"
+    ],
+    "features": [
+      "dark_or_curse_mode",
+      "burnt_cursed_paper",
+      "paper_wrinkle",
+      "parchment",
+      "tea_stain"
+    ],
+    "missingAssets": [],
+    "externalHosts": [],
+    "trackerHits": [],
+    "pages": [
+      {
+        "path": "index.html",
+        "title": "TDS BGS & Photography | HOME"
+      },
+      {
+        "path": "bgs-sindbad.html",
+        "title": "BGS Deep Report: Sindbad's Voyage | teru_luce_"
+      },
+      {
+        "path": "bgs-tot.html",
+        "title": "BGS Deep Report: Tower of Terror | teru_luce_"
+      },
+      {
+        "path": "profile.html",
+        "title": "Profile | teru_luce_"
+      }
+    ]
+  },
+  {
+    "id": "522ed061",
+    "sha": "522ed0616ed950a01bd78799274386cd7cfe1546",
+    "dateJst": "2026-05-28 23:13:26",
+    "dateUtc": "2026-05-28T14:13:26Z",
+    "author": "teru_luce_",
+    "commitMessage": "Update index.html",
+    "totalRepoFiles": 47,
+    "archivedFiles": 46,
+    "htmlCount": 16,
+    "cssCount": 0,
+    "jsCount": 0,
+    "imgCount": 29,
+    "totalSizeBytes": 49507806,
+    "pageTitle": "BGS Chronicles | 冒険とイマジネーションの記録",
+    "bgColor": "radial-gradient(#1a2a6c → #b21f1f → #fdbb2d)",
+    "fonts": [
+      "Cormorant Garamond",
+      "Noto Serif JP",
+      "Cinzel",
+      "Montserrat",
+      "Pinyon Script"
+    ],
+    "features": [
+      "dark_or_curse_mode",
+      "burnt_cursed_paper",
+      "paper_wrinkle",
+      "parchment",
+      "tea_stain"
+    ],
+    "missingAssets": [],
+    "externalHosts": [
+      "fonts.googleapis.com",
+      "fonts.gstatic.com",
+      "teruluce07-cmd.github.io",
+      "www.instagram.com"
+    ],
+    "trackerHits": [],
+    "pages": [
+      {
+        "path": "index.html",
+        "title": "BGS Chronicles | 冒険とイマジネーションの記録"
+      },
+      {
+        "path": "bgs-bb.html",
+        "title": "BGS Deep Report: Beauty and the Beast | teru_luce_"
+      },
+      {
+        "path": "bgs-btm.html",
+        "title": "BGS Deep Report: Big Thunder Mountain | teru_luce_"
+      },
+      {
+        "path": "bgs-fs.html",
+        "title": "BGS Deep Report: Fantasy Springs | teru_luce_"
+      },
+      {
+        "path": "bgs-haunted.html",
+        "title": "BGS Deep Report: Haunted Mansion | teru_luce_"
+      },
+      {
+        "path": "bgs-indy.html",
+        "title": "BGS Deep Report: Indiana Jones | teru_luce_"
+      },
+      {
+        "path": "bgs-raging.html",
+        "title": "BGS Deep Report: Raging Spirits | teru_luce_"
+      },
+      {
+        "path": "bgs-sea.html",
+        "title": "BGS Archives: S.E.A. | teru_luce_"
+      },
+      {
+        "path": "bgs-sindbad.html",
+        "title": "BGS Deep Report: Sindbad's Voyage | teru_luce_"
+      },
+      {
+        "path": "bgs-sm.html",
+        "title": "BGS Deep Report: Splash Mountain | teru_luce_"
+      },
+      {
+        "path": "bgs-soarin.html",
+        "title": "BGS Deep Report: Soarin' | teru_luce_"
+      },
+      {
+        "path": "bgs-spatial-epic.html",
+        "title": "BGS Chronicle: TDS Spatial Epic | teru_luce_"
+      },
+      {
+        "path": "bgs-tl.html",
+        "title": "BGS Deep Report: Tomorrowland | teru_luce_"
+      },
+      {
+        "path": "bgs-tot.html",
+        "title": "BGS Deep Report: Tower of Terror | teru_luce_"
+      },
+      {
+        "path": "google08d8e25bd674c0c8.html",
+        "title": "google08d8e25bd674c0c8.html"
+      },
+      {
+        "path": "profile.html",
+        "title": "Profile | teru_luce_"
+      }
+    ]
+  },
+  {
+    "id": "99edf07b",
+    "sha": "99edf07b08a68a210d230d79d0412359ce74fd11",
+    "dateJst": "2026-06-01 00:39:15",
+    "dateUtc": "2026-05-31T15:39:15Z",
+    "author": "teru_luce_",
+    "commitMessage": "Update bgs-haunted.html",
+    "totalRepoFiles": 58,
+    "archivedFiles": 56,
+    "htmlCount": 18,
+    "cssCount": 0,
+    "jsCount": 0,
+    "imgCount": 37,
+    "totalSizeBytes": 63874605,
+    "pageTitle": "BGS Chronicles | 東京ディズニーリゾート アトラクション背景設定（BGS）資料集",
+    "bgColor": "#EAD9BC",
+    "fonts": [
+      "Alex Brush",
+      "Cinzel",
+      "Cormorant Garamond",
+      "Noto Serif JP"
+    ],
+    "features": [
+      "dark_or_curse_mode",
+      "burnt_cursed_paper",
+      "paper_wrinkle",
+      "parchment",
+      "tea_stain"
+    ],
+    "missingAssets": [
+      {
+        "page": "bgs-tdlhistory.html",
+        "ref": "tdl-entrance-sunset.jpg"
+      }
+    ],
+    "externalHosts": [
+      "fonts.googleapis.com",
+      "fonts.gstatic.com",
+      "teruluce07-cmd.github.io",
+      "www.instagram.com"
+    ],
+    "trackerHits": [],
+    "pages": [
+      {
+        "path": "index.html",
+        "title": "BGS Chronicles | 東京ディズニーリゾート アトラクション背景設定（BGS）資料集"
+      },
+      {
+        "path": "bgs-bb.html",
+        "title": "BGS Deep Report: Beauty and the Beast | teru_luce_"
+      },
+      {
+        "path": "bgs-btm.html",
+        "title": "BGS Deep Report: Big Thunder Mountain | teru_luce_"
+      },
+      {
+        "path": "bgs-fs.html",
+        "title": "BGS Deep Report: Fantasy Springs | teru_luce_"
+      },
+      {
+        "path": "bgs-haunted.html",
+        "title": "BGS Deep Report: Haunted Mansion | teru_luce_"
+      },
+      {
+        "path": "bgs-indy.html",
+        "title": "BGS Deep Report: Indiana Jones | teru_luce_"
+      },
+      {
+        "path": "bgs-raging.html",
+        "title": "BGS Deep Report: Raging Spirits | teru_luce_"
+      },
+      {
+        "path": "bgs-sea.html",
+        "title": "S.E.A. Archives | 探検家・冒険家学会の記録 — BGS Chronicles"
+      },
+      {
+        "path": "bgs-sindbad.html",
+        "title": "BGS Deep Report: Sindbad's Voyage | teru_luce_"
+      },
+      {
+        "path": "bgs-sm.html",
+        "title": "BGS Deep Report: Splash Mountain | teru_luce_"
+      },
+      {
+        "path": "bgs-smallworld.html",
+        "title": "It's a Small World | 世界をつなぐ船旅の記録 — BGS Chronicles"
+      },
+      {
+        "path": "bgs-soarin.html",
+        "title": "BGS Deep Report: Soarin' | teru_luce_"
+      },
+      {
+        "path": "bgs-spatial-epic.html",
+        "title": "BGS Chronicle: TDS Spatial Epic | teru_luce_"
+      },
+      {
+        "path": "bgs-tdlhistory.html",
+        "title": "Tokyo Disneyland | 夢と革新が紡いだ王国の記憶 — BGS Chronicles"
+      },
+      {
+        "path": "bgs-tl.html",
+        "title": "BGS Deep Report: Tomorrowland | teru_luce_"
+      },
+      {
+        "path": "bgs-tot.html",
+        "title": "BGS Deep Report: Tower of Terror | teru_luce_"
+      },
+      {
+        "path": "google08d8e25bd674c0c8.html",
+        "title": "google08d8e25bd674c0c8.html"
+      },
+      {
+        "path": "profile.html",
+        "title": "Profile | teru_luce_"
+      }
+    ]
+  },
+  {
+    "id": "752da1cb",
+    "sha": "752da1cbd0e30b9c04e3434e48739db464c62f57",
+    "dateJst": "2026-06-03 16:10:20",
+    "dateUtc": "2026-06-03T07:10:20Z",
+    "author": "teru_luce_",
+    "commitMessage": "Update index.html",
+    "totalRepoFiles": 67,
+    "archivedFiles": 65,
+    "htmlCount": 19,
+    "cssCount": 0,
+    "jsCount": 0,
+    "imgCount": 45,
+    "totalSizeBytes": 76782211,
+    "pageTitle": "BGS Chronicles | 東京ディズニーリゾート バックグラウンドストーリー資料集",
+    "bgColor": "#F5EDD8",
+    "fonts": [
+      "Playfair Display",
+      "Playfair Display SC",
+      "Special Elite",
+      "Libre Baskerville",
+      "Noto Serif JP"
+    ],
+    "features": [
+      "paper_wrinkle",
+      "dark_or_curse_mode",
+      "burnt_cursed_paper",
+      "parchment",
+      "tea_stain"
+    ],
+    "missingAssets": [],
+    "externalHosts": [
+      "fonts.googleapis.com",
+      "fonts.gstatic.com",
+      "teruluce07-cmd.github.io",
+      "www.instagram.com"
+    ],
+    "trackerHits": [],
+    "pages": [
+      {
+        "path": "index.html",
+        "title": "BGS Chronicles | 東京ディズニーリゾート バックグラウンドストーリー資料集"
+      },
+      {
+        "path": "bgs-bb.html",
+        "title": "BGS Deep Report: Beauty and the Beast | teru_luce_"
+      },
+      {
+        "path": "bgs-btm.html",
+        "title": "BGS Deep Report: Big Thunder Mountain | teru_luce_"
+      },
+      {
+        "path": "bgs-fs.html",
+        "title": "BGS Deep Report: Fantasy Springs | teru_luce_"
+      },
+      {
+        "path": "bgs-haunted.html",
+        "title": "BGS Deep Report: Haunted Mansion | teru_luce_"
+      },
+      {
+        "path": "bgs-indy.html",
+        "title": "BGS Deep Report: Indiana Jones | teru_luce_"
+      },
+      {
+        "path": "bgs-raging.html",
+        "title": "BGS Deep Report: Raging Spirits | teru_luce_"
+      },
+      {
+        "path": "bgs-sea.html",
+        "title": "S.E.A. Archives | 探検家・冒険家学会の記録 — BGS Chronicles"
+      },
+      {
+        "path": "bgs-sindbad.html",
+        "title": "BGS Deep Report: Sindbad's Voyage | teru_luce_"
+      },
+      {
+        "path": "bgs-sm.html",
+        "title": "BGS Deep Report: Splash Mountain | teru_luce_"
+      },
+      {
+        "path": "bgs-smallworld.html",
+        "title": "It's a Small World | スモワの仕組み・人形・いつからある歴史や都市伝説を紐解くBGSコラム — BGS Chronicles"
+      },
+      {
+        "path": "bgs-soarin.html",
+        "title": "BGS Deep Report: Soarin' | teru_luce_"
+      },
+      {
+        "path": "bgs-spatial-epic.html",
+        "title": "BGS Chronicle: TDS Spatial Epic | teru_luce_"
+      },
+      {
+        "path": "bgs-tdlhistory.html",
+        "title": "BGS Deep Report: Cinderella Castle | teru_luce_"
+      },
+      {
+        "path": "bgs-tl.html",
+        "title": "BGS Deep Report: Tomorrowland | teru_luce_"
+      },
+      {
+        "path": "bgs-tot.html",
+        "title": "BGS Deep Report: Tower of Terror | teru_luce_"
+      },
+      {
+        "path": "cinderella-castle.html",
+        "title": "BGS Deep Report: Cinderella Castle | teru_luce_"
+      },
+      {
+        "path": "google08d8e25bd674c0c8.html",
+        "title": "google08d8e25bd674c0c8.html"
+      },
+      {
+        "path": "profile.html",
+        "title": "Profile | teru_luce_"
+      }
+    ]
+  },
+  {
+    "id": "f3038630",
+    "sha": "f3038630929596c795d1ee5d16a60ab381f20e92",
+    "dateJst": "2026-10-14 14:49:58",
+    "dateUtc": "2026-10-14T05:49:58Z",
+    "author": "teru_luce_",
+    "commitMessage": "スマホ最適化：共通mobile.cssを追加し全ページに適用 (#29)",
+    "totalRepoFiles": 85,
+    "archivedFiles": 79,
+    "htmlCount": 23,
+    "cssCount": 1,
+    "jsCount": 0,
+    "imgCount": 53,
+    "totalSizeBytes": 19550915,
+    "pageTitle": "ディズニーBGS資料集｜東京ディズニーリゾートのバックグラウンドストーリー",
+    "bgColor": "#F5EDD8",
+    "fonts": [
+      "Playfair Display",
+      "Playfair Display SC",
+      "Special Elite",
+      "Libre Baskerville",
+      "Noto Serif JP"
+    ],
+    "features": [
+      "mobile_css"
+    ],
+    "missingAssets": [],
+    "externalHosts": [
+      "fonts.googleapis.com",
+      "fonts.gstatic.com",
+      "teruluce.github.io",
+      "www.instagram.com",
+      "x.com"
+    ],
+    "trackerHits": [],
+    "pages": [
+      {
+        "path": "index.html",
+        "title": "ディズニーBGS資料集｜東京ディズニーリゾートのバックグラウンドストーリー"
+      },
+      {
+        "path": "bgs-bb.html",
+        "title": "美女と野獣エリアのBGS（背景設定）｜東京ディズニーランド — BGS Chronicles"
+      },
+      {
+        "path": "bgs-btm.html",
+        "title": "ビッグサンダー・マウンテンのBGS（背景設定）｜東京ディズニーランド — BGS Chronicles"
+      },
+      {
+        "path": "bgs-electricalparade.html",
+        "title": "東京ディズニーランド・エレクトリカルパレードの歴史とBGS｜ディズニーBGS資料集"
+      },
+      {
+        "path": "bgs-fs.html",
+        "title": "ファンタジースプリングスのBGS（背景設定）｜東京ディズニーシー — BGS Chronicles"
+      },
+      {
+        "path": "bgs-haunted.html",
+        "title": "ホーンテッドマンションのBGS（背景設定）｜東京ディズニーランド — BGS Chronicles"
+      },
+      {
+        "path": "bgs-indy.html",
+        "title": "インディ・ジョーンズ・アドベンチャーのBGS（背景設定）｜東京ディズニーシー — BGS Chronicles"
+      },
+      {
+        "path": "bgs-raging.html",
+        "title": "レイジングスピリッツのBGS（背景設定）｜東京ディズニーシー — BGS Chronicles"
+      },
+      {
+        "path": "bgs-sea.html",
+        "title": "S.E.A.（探検家・冒険家学会）のBGS｜ディズニーBGS資料集"
+      },
+      {
+        "path": "bgs-sindbad.html",
+        "title": "シンドバッド・ストーリーブック・ヴォヤッジのBGS（背景設定）｜東京ディズニーシー — BGS Chronicles"
+      },
+      {
+        "path": "bgs-sm.html",
+        "title": "スプラッシュ・マウンテンのBGS（背景設定）｜東京ディズニーランド — BGS Chronicles"
+      },
+      {
+        "path": "bgs-smallworld.html",
+        "title": "イッツ・ア・スモールワールドのBGSとデザイン｜ディズニーBGS資料集"
+      },
+      {
+        "path": "bgs-soarin.html",
+        "title": "ソアリン：ファンタスティック・フライトのBGS（背景設定）｜東京ディズニーシー — BGS Chronicles"
+      },
+      {
+        "path": "bgs-spatial-epic.html",
+        "title": "TDS 8つのテーマポートのBGS（背景設定）｜東京ディズニーシー — BGS Chronicles"
+      },
+      {
+        "path": "bgs-tdlhistory.html",
+        "title": "東京ディズニーランドの歴史とBGS｜ディズニーBGS資料集"
+      },
+      {
+        "path": "bgs-tl.html",
+        "title": "トゥモローランドのBGS（背景設定）｜東京ディズニーランド — BGS Chronicles"
+      },
+      {
+        "path": "bgs-tot.html",
+        "title": "タワー・オブ・テラーのBGS（背景設定）｜東京ディズニーシー — BGS Chronicles"
+      },
+      {
+        "path": "bgs-worldbazaar.html",
+        "title": "ワールドバザールのBGS（背景設定）｜東京ディズニーランド — BGS Chronicles"
+      },
+      {
+        "path": "cinderella-castle.html",
+        "title": "シンデレラ城のBGS（背景設定）｜東京ディズニーランド — BGS Chronicles"
+      },
+      {
+        "path": "google08d8e25bd674c0c8.html",
+        "title": "google08d8e25bd674c0c8.html"
+      },
+      {
+        "path": "profile.html",
+        "title": "てるについて｜BGS Chronicles"
+      },
+      {
+        "path": "sites.html",
+        "title": "ディズニーをめぐる、ふたつの入口 | BGS Chronicles / Disney Discovery"
+      },
+      {
+        "path": "World bazaar.html",
+        "title": "ワールドバザールのBGS（背景設定）｜東京ディズニーランド — BGS Chronicles"
+      }
+    ]
+  },
+  {
+    "id": "32c33643",
+    "sha": "32c3364307e745bed098d1d1b098d3e439b1c4a2",
+    "dateJst": "2026-10-31 11:26:32",
+    "dateUtc": "2026-10-31T02:26:32Z",
+    "author": "teru_luce_",
+    "commitMessage": "Merge pull request #89 from teruluce/codex/letterpress-typography",
+    "totalRepoFiles": 175,
+    "archivedFiles": 152,
+    "htmlCount": 27,
+    "cssCount": 9,
+    "jsCount": 1,
+    "imgCount": 108,
+    "totalSizeBytes": 24993221,
+    "pageTitle": "BGS Chronicles｜東京ディズニーリゾートのバックグラウンドストーリー",
+    "bgColor": "#F5EDD8",
+    "fonts": [
+      "Playfair Display",
+      "Playfair Display SC",
+      "Special Elite",
+      "Libre Baskerville",
+      "Noto Serif JP"
+    ],
+    "features": [
+      "mobile_css"
+    ],
+    "missingAssets": [],
+    "externalHosts": [
+      "attractionsmagazine.com",
+      "blogmickey.com",
+      "en.wikipedia.org",
+      "fonts.googleapis.com",
+      "fonts.gstatic.com",
+      "mainstreetlibrary.substack.com",
+      "teruluce.github.io",
+      "umezu0505.com",
+      "wdwnt.com",
+      "www.laughingplace.com",
+      "www.tokyodisneyresort.jp",
+      "x.com"
+    ],
+    "trackerHits": [],
+    "pages": [
+      {
+        "path": "index.html",
+        "title": "BGS Chronicles｜東京ディズニーリゾートのバックグラウンドストーリー"
+      },
+      {
+        "path": "bgs-bb.html",
+        "title": "美女と野獣エリアのBGS（背景設定）｜東京ディズニーランド — BGS Chronicles"
+      },
+      {
+        "path": "bgs-btm.html",
+        "title": "ビッグサンダー・マウンテンのBGS（背景設定）｜東京ディズニーランド — BGS Chronicles"
+      },
+      {
+        "path": "bgs-electricalparade.html",
+        "title": "東京ディズニーランド・エレクトリカルパレードの歴史とBGS｜ディズニーBGS資料集"
+      },
+      {
+        "path": "bgs-fs.html",
+        "title": "ファンタジースプリングスのBGS（背景設定）｜東京ディズニーシー — BGS Chronicles"
+      },
+      {
+        "path": "bgs-genesis.html",
+        "title": "物語が紡ぐ、ディズニーパークの歴史｜世界のパークとBGSの進化史 — BGS Chronicles"
+      },
+      {
+        "path": "bgs-haunted.html",
+        "title": "ホーンテッドマンションのBGS（背景設定）｜東京ディズニーランド — BGS Chronicles"
+      },
+      {
+        "path": "bgs-indy.html",
+        "title": "インディ・ジョーンズ・アドベンチャーのBGS（背景設定）｜東京ディズニーシー — BGS Chronicles"
+      },
+      {
+        "path": "bgs-mysterious-island.html",
+        "title": "ミステリアスアイランドのBGS｜ネモ船長の秘密基地と火山島の暮らし — BGS Chronicles"
+      },
+      {
+        "path": "bgs-origins.html",
+        "title": "東京ディズニーシー誕生史｜ポート・ディズニーから灯台、アクアスフィアまで — BGS Chronicles"
+      },
+      {
+        "path": "bgs-portdiscovery.html",
+        "title": "ポートディスカバリーのBGS（背景設定）とアクアトピア｜東京ディズニーシー — BGS Chronicles"
+      },
+      {
+        "path": "bgs-raging.html",
+        "title": "レイジングスピリッツのBGS（背景設定）｜東京ディズニーシー — BGS Chronicles"
+      },
+      {
+        "path": "bgs-sea.html",
+        "title": "S.E.A.（探検家・冒険家学会）のBGS｜ディズニーBGS資料集"
+      },
+      {
+        "path": "bgs-sindbad.html",
+        "title": "シンドバッド・ストーリーブック・ヴォヤッジのBGS（背景設定）｜東京ディズニーシー — BGS Chronicles"
+      },
+      {
+        "path": "bgs-sm.html",
+        "title": "スプラッシュ・マウンテンのBGS（背景設定）｜東京ディズニーランド — BGS Chronicles"
+      },
+      {
+        "path": "bgs-smallworld.html",
+        "title": "イッツ・ア・スモールワールドのBGSとデザイン｜ディズニーBGS資料集"
+      },
+      {
+        "path": "bgs-soarin.html",
+        "title": "ソアリン：ファンタスティック・フライトのBGS（背景設定）｜東京ディズニーシー — BGS Chronicles"
+      },
+      {
+        "path": "bgs-spatial-epic.html",
+        "title": "TDS 8つのテーマポートのBGS（背景設定）｜東京ディズニーシー — BGS Chronicles"
+      },
+      {
+        "path": "bgs-tdlhistory.html",
+        "title": "東京ディズニーランドの歴史とBGS｜ディズニーBGS資料集"
+      },
+      {
+        "path": "bgs-tl.html",
+        "title": "トゥモローランドのBGS（背景設定）｜東京ディズニーランド — BGS Chronicles"
+      },
+      {
+        "path": "bgs-tot.html",
+        "title": "タワー・オブ・テラーのBGS（背景設定）｜東京ディズニーシー — BGS Chronicles"
+      },
+      {
+        "path": "bgs-worldbazaar.html",
+        "title": "ワールドバザールのBGS（背景設定）｜東京ディズニーランド — BGS Chronicles"
+      },
+      {
+        "path": "cinderella-castle.html",
+        "title": "シンデレラ城のBGS（背景設定）｜東京ディズニーランド — BGS Chronicles"
+      },
+      {
+        "path": "google08d8e25bd674c0c8.html",
+        "title": "google08d8e25bd674c0c8.html"
+      },
+      {
+        "path": "profile.html",
+        "title": "てるについて｜BGS Chronicles"
+      },
+      {
+        "path": "sites.html",
+        "title": "ディズニーをめぐる、ふたつの入口 | BGS Chronicles / Disney Discovery"
+      },
+      {
+        "path": "World bazaar.html",
+        "title": "ワールドバザールのBGS（背景設定）｜東京ディズニーランド — BGS Chronicles"
+      }
+    ]
+  },
+  {
+    "id": "9a8e3c53",
+    "sha": "9a8e3c53f9337eb5c9a311e0f93c5c0296c9c898",
+    "dateJst": "2026-11-22 17:20:05",
+    "dateUtc": "2026-11-22T08:20:05Z",
+    "author": "teru_luce_",
+    "commitMessage": "Merge pull request #128 from teruluce/codex/sitewide-search-20261122",
+    "totalRepoFiles": 221,
+    "archivedFiles": 188,
+    "htmlCount": 28,
+    "cssCount": 13,
+    "jsCount": 1,
+    "imgCount": 138,
+    "totalSizeBytes": 31495759,
+    "pageTitle": "ディズニーのBGS資料集｜ランド・シーのバックグラウンドストーリー — BGS Chronicles",
+    "bgColor": "#F5EDD8",
+    "fonts": [
+      "Playfair Display",
+      "Playfair Display SC",
+      "Special Elite",
+      "Libre Baskerville",
+      "Noto Serif JP"
+    ],
+    "features": [
+      "mobile_css"
+    ],
+    "missingAssets": [],
+    "externalHosts": [
+      "fonts.googleapis.com",
+      "fonts.gstatic.com",
+      "teruluce.github.io",
+      "x.com"
+    ],
+    "trackerHits": [],
+    "pages": [
+      {
+        "path": "index.html",
+        "title": "ディズニーのBGS資料集｜ランド・シーのバックグラウンドストーリー — BGS Chronicles"
+      },
+      {
+        "path": "bgs-bb.html",
+        "title": "美女と野獣エリアのBGS｜野獣の城の6つの部屋とベルの村の蹄鉄 — BGS Chronicles"
+      },
+      {
+        "path": "bgs-btm.html",
+        "title": "ビッグサンダー・マウンテンのBGS｜金鉱の歴史と鉱夫が使ったベル — BGS Chronicles"
+      },
+      {
+        "path": "bgs-electricalparade.html",
+        "title": "エレクトリカルパレードの歴史｜光と音楽が東京のドリームライツになるまで — BGS Chronicles"
+      },
+      {
+        "path": "bgs-fs.html",
+        "title": "ファンタジースプリングスのBGS｜精霊の泉の伝説とダッチェスの招待状 — BGS Chronicles"
+      },
+      {
+        "path": "bgs-genesis.html",
+        "title": "物語が紡ぐ、ディズニーパークの歴史｜世界のパークとBGSの進化史 — BGS Chronicles"
+      },
+      {
+        "path": "bgs-haunted.html",
+        "title": "ホーンテッドマンションのBGS｜999人の亡霊と東京の館が建つ場所 — BGS Chronicles"
+      },
+      {
+        "path": "bgs-indy.html",
+        "title": "インディ・ジョーンズ・アドベンチャーのBGS｜クリスタルスカルの魔宮と若さの泉 — BGS Chronicles"
+      },
+      {
+        "path": "bgs-miracosta.html",
+        "title": "ホテルミラコスタのBGS｜ザンビーニ家が旅人を迎えた港 — BGS Chronicles"
+      },
+      {
+        "path": "bgs-mysterious-island.html",
+        "title": "ミステリアスアイランドのBGS｜ネモ船長の秘密基地と火山島の暮らし — BGS Chronicles"
+      },
+      {
+        "path": "bgs-origins.html",
+        "title": "東京ディズニーシー誕生史｜ポート・ディズニーから灯台、アクアスフィアまで — BGS Chronicles"
+      },
+      {
+        "path": "bgs-portdiscovery.html",
+        "title": "ポートディスカバリーのBGS｜アクアトピアの仕組みとストームライダーの歴史 — BGS Chronicles"
+      },
+      {
+        "path": "bgs-raging.html",
+        "title": "レイジングスピリッツのBGS｜火と水の神々、発掘現場に残るハイタワーの痕跡 — BGS Chronicles"
+      },
+      {
+        "path": "bgs-sea.html",
+        "title": "ディズニーのS.E.A.（探検家・冒険家学会）とは｜メンバーと世界の拠点 — BGS Chronicles"
+      },
+      {
+        "path": "bgs-sindbad.html",
+        "title": "シンドバッド・ストーリーブック・ヴォヤッジの歴史｜チャンドゥと音楽が彩る船旅 — BGS Chronicles"
+      },
+      {
+        "path": "bgs-sm.html",
+        "title": "スプラッシュ・マウンテンのBGS｜大洪水とうさぎどん、クリッターカントリーの暮らし — BGS Chronicles"
+      },
+      {
+        "path": "bgs-smallworld.html",
+        "title": "イッツ・ア・スモールワールドの歴史｜メアリー・ブレアの色彩とシャーマン兄弟の曲 — BGS Chronicles"
+      },
+      {
+        "path": "bgs-soarin.html",
+        "title": "ソアリンのBGS｜カメリア・ファルコと東京の飛行博物館の物語 — BGS Chronicles"
+      },
+      {
+        "path": "bgs-spatial-epic.html",
+        "title": "東京ディズニーシーの8つのテーマポート｜港ごとの時代と背景ストーリー — BGS Chronicles"
+      },
+      {
+        "path": "bgs-tdlhistory.html",
+        "title": "東京ディズニーランド開園の歴史｜浦安の埋め立てから1983年の開園まで — BGS Chronicles"
+      },
+      {
+        "path": "bgs-tl.html",
+        "title": "トゥモローランドのBGS｜スペース・マウンテンからスター・ツアーズまで — BGS Chronicles"
+      },
+      {
+        "path": "bgs-tot.html",
+        "title": "タワー・オブ・テラーのストーリーとBGS｜シリキの呪いとホテル・ハイタワー — BGS Chronicles"
+      },
+      {
+        "path": "bgs-worldbazaar.html",
+        "title": "ワールドバザールのBGS｜ガラス屋根の理由と2階の窓に刻まれた名前 — BGS Chronicles"
+      },
+      {
+        "path": "cinderella-castle.html",
+        "title": "東京ディズニーランドのシンデレラ城｜遠近法と城内の回廊、かつての冒険 — BGS Chronicles"
+      },
+      {
+        "path": "google08d8e25bd674c0c8.html",
+        "title": "google08d8e25bd674c0c8.html"
+      },
+      {
+        "path": "profile.html",
+        "title": "運営者てる（teru_luce_）のプロフィール — BGS Chronicles"
+      },
+      {
+        "path": "sites.html",
+        "title": "BGS ChroniclesとDisney Discovery｜ディズニーの物語を読むサイト案内"
+      },
+      {
+        "path": "World bazaar.html",
+        "title": "ワールドバザールのBGS（背景設定）｜東京ディズニーランド — BGS Chronicles"
+      }
+    ]
+  },
+  {
+    "id": "20b514c2",
+    "sha": "20b514c2443b78caae13d4be43a61119e3c74109",
+    "dateJst": "2026-12-25 01:12:35",
+    "dateUtc": "2026-12-24T16:12:35Z",
+    "author": "teru_luce_",
+    "commitMessage": "Merge pull request #180 from teruluce/codex/bgs-research-desk",
+    "totalRepoFiles": 543,
+    "archivedFiles": 437,
+    "htmlCount": 35,
+    "cssCount": 15,
+    "jsCount": 17,
+    "imgCount": 358,
+    "totalSizeBytes": 60408988,
+    "pageTitle": "ディズニーのBGS資料集｜ランド・シーのバックグラウンドストーリー — BGS Chronicles",
+    "bgColor": "#F5EDD8",
+    "fonts": [
+      "Playfair Display",
+      "Playfair Display SC",
+      "Special Elite",
+      "Libre Baskerville",
+      "Noto Serif JP"
+    ],
+    "features": [
+      "site_search",
+      "connections",
+      "archives",
+      "mobile_css",
+      "tea_stain",
+      "timeline"
+    ],
+    "missingAssets": [],
+    "externalHosts": [
+      "attractionsmagazine.com",
+      "chatgpt.com",
+      "dejiki.com",
+      "fonts.googleapis.com",
+      "fonts.gstatic.com",
+      "teruluce.github.io",
+      "www.tokyodisneyresort.jp",
+      "x.com"
+    ],
+    "trackerHits": [],
+    "pages": [
+      {
+        "path": "index.html",
+        "title": "ディズニーのBGS資料集｜ランド・シーのバックグラウンドストーリー — BGS Chronicles"
+      },
+      {
+        "path": "archives.html",
+        "title": "資料室｜BGS Archives — BGS Chronicles"
+      },
+      {
+        "path": "bgs-americanwaterfront.html",
+        "title": "アメリカンウォーターフロントのBGS｜線路と灯りが語る港町 — BGS Chronicles"
+      },
+      {
+        "path": "bgs-bb.html",
+        "title": "美女と野獣エリアのBGS｜野獣の城の6つの部屋とベルの村の蹄鉄 — BGS Chronicles"
+      },
+      {
+        "path": "bgs-btm.html",
+        "title": "ビッグサンダー・マウンテンのBGS｜金鉱の歴史と鉱夫が使ったベル — BGS Chronicles"
+      },
+      {
+        "path": "bgs-electricalparade.html",
+        "title": "エレクトリカルパレードの歴史と2027年のリニューアル — BGS Chronicles"
+      },
+      {
+        "path": "bgs-fs.html",
+        "title": "ファンタジースプリングスのBGS｜精霊の泉の伝説とダッチェスの招待状 — BGS Chronicles"
+      },
+      {
+        "path": "bgs-genesis.html",
+        "title": "物語が紡ぐ、ディズニーパークの歴史｜世界のパークとBGSの進化史 — BGS Chronicles"
+      },
+      {
+        "path": "bgs-haunted.html",
+        "title": "ホーンテッドマンションのBGS｜千人目を待つ館 — BGS Chronicles"
+      },
+      {
+        "path": "bgs-indy.html",
+        "title": "インディ・ジョーンズ・アドベンチャーのBGS｜クリスタルスカルの魔宮と若さの泉 — BGS Chronicles"
+      },
+      {
+        "path": "bgs-jungle-cruise.html",
+        "title": "ジャングルクルーズのBGS｜密林をめぐる探険と船長たちの物語 — BGS Chronicles"
+      },
+      {
+        "path": "bgs-miracosta.html",
+        "title": "ホテルミラコスタのBGS｜ザンビーニ家が旅人を迎えた港 — BGS Chronicles"
+      },
+      {
+        "path": "bgs-mysterious-island.html",
+        "title": "ミステリアスアイランドのBGS｜ネモ船長の秘密基地と火山島の暮らし — BGS Chronicles"
+      },
+      {
+        "path": "bgs-origins.html",
+        "title": "東京ディズニーシー誕生史｜ポート・ディズニーから灯台、アクアスフィアまで — BGS Chronicles"
+      },
+      {
+        "path": "bgs-portdiscovery.html",
+        "title": "ポートディスカバリーのBGS｜アクアトピアの仕組みとストームライダーの歴史 — BGS Chronicles"
+      },
+      {
+        "path": "bgs-raging.html",
+        "title": "レイジングスピリッツのBGS｜火と水の神々、発掘現場に残るハイタワーの痕跡 — BGS Chronicles"
+      },
+      {
+        "path": "bgs-sea.html",
+        "title": "ディズニーのS.E.A.（探検家・冒険家学会）とは｜メンバーと世界の拠点 — BGS Chronicles"
+      },
+      {
+        "path": "bgs-sindbad.html",
+        "title": "シンドバッド・ストーリーブック・ヴォヤッジの歴史｜チャンドゥと音楽が彩る船旅 — BGS Chronicles"
+      },
+      {
+        "path": "bgs-sm.html",
+        "title": "スプラッシュ・マウンテンのBGS｜大洪水とうさぎどん、クリッターカントリーの暮らし — BGS Chronicles"
+      },
+      {
+        "path": "bgs-smallworld.html",
+        "title": "イッツ・ア・スモールワールドの歴史｜1964年の万博から東京の船旅へ — BGS Chronicles"
+      },
+      {
+        "path": "bgs-soarin.html",
+        "title": "ソアリンのBGS｜カメリア・ファルコと東京の飛行博物館の物語 — BGS Chronicles"
+      },
+      {
+        "path": "bgs-spatial-epic.html",
+        "title": "東京ディズニーシーの8つのテーマポート｜港ごとの時代と背景ストーリー — BGS Chronicles"
+      },
+      {
+        "path": "bgs-ss-columbia.html",
+        "title": "S.S.コロンビア号のBGS｜大西洋を渡る黄金時代の豪華客船 — BGS Chronicles"
+      },
+      {
+        "path": "bgs-tdlhistory.html",
+        "title": "東京ディズニーランド開園の歴史｜浦安の埋め立てから1983年の開園まで — BGS Chronicles"
+      },
+      {
+        "path": "bgs-tl.html",
+        "title": "トゥモローランドのBGS｜スペース・マウンテンからスター・ツアーズまで — BGS Chronicles"
+      },
+      {
+        "path": "bgs-tot.html",
+        "title": "タワー・オブ・テラーのストーリーとBGS｜シリキの呪いとホテル・ハイタワー — BGS Chronicles"
+      },
+      {
+        "path": "bgs-world-of-dreams.html",
+        "title": "東京ディズニーランドの7つのテーマランドのBGS・歴史 — BGS Chronicles"
+      },
+      {
+        "path": "bgs-worldbazaar.html",
+        "title": "ワールドバザールのBGS｜ガラス屋根の理由と2階の窓に刻まれた名前 — BGS Chronicles"
+      },
+      {
+        "path": "cinderella-castle.html",
+        "title": "東京ディズニーランドのシンデレラ城｜遠近法と城内の回廊、かつての冒険 — BGS Chronicles"
+      },
+      {
+        "path": "connections.html",
+        "title": "S.E.A. をめぐる相関図｜BGS Connections — BGS Chronicles"
+      },
+      {
+        "path": "google08d8e25bd674c0c8.html",
+        "title": "google08d8e25bd674c0c8.html"
+      },
+      {
+        "path": "profile.html",
+        "title": "運営者てる（teru_luce_）のプロフィール — BGS Chronicles"
+      },
+      {
+        "path": "sites.html",
+        "title": "BGS ChroniclesとDisney Discovery｜ディズニーの物語を読むサイト案内"
+      },
+      {
+        "path": "World bazaar.html",
+        "title": "ワールドバザールのBGS（背景設定）｜東京ディズニーランド — BGS Chronicles"
+      }
+    ]
+  },
+  {
+    "id": "12b6298d",
+    "sha": "12b6298dcc717b405ce0f344bc1432eba94d04ef",
+    "dateJst": "2026-12-29 20:32:29",
+    "dateUtc": "2026-12-29T11:32:29Z",
+    "author": "teru_luce_",
+    "commitMessage": "Merge pull request #201 from teruluce/codex/sea-chronicles-20261229",
+    "totalRepoFiles": 588,
+    "archivedFiles": 473,
+    "htmlCount": 37,
+    "cssCount": 19,
+    "jsCount": 20,
+    "imgCount": 381,
+    "totalSizeBytes": 68027974,
+    "pageTitle": "ディズニーのBGS資料集｜ランド・シーのバックグラウンドストーリー — BGS Chronicles",
+    "bgColor": "#F5EDD8",
+    "fonts": [
+      "Playfair Display",
+      "Playfair Display SC",
+      "Special Elite",
+      "Libre Baskerville",
+      "Noto Serif JP"
+    ],
+    "features": [
+      "site_search",
+      "timeline",
+      "connections",
+      "archives",
+      "mobile_css",
+      "tea_stain"
+    ],
+    "missingAssets": [],
+    "externalHosts": [
+      "attractionsmagazine.com",
+      "blogmickey.com",
+      "chatgpt.com",
+      "d23.com",
+      "dejiki.com",
+      "disneyparksblog.com",
+      "disneyworld.disney.go.com",
+      "fonts.googleapis.com",
+      "fonts.gstatic.com",
+      "jungleskipper.com",
+      "news.disneylandparis.com",
+      "seadict.dbstory.jp",
+      "teruluce.github.io",
+      "wdwnt.com",
+      "www.hongkongdisneyland.com",
+      "www.laughingplace.com",
+      "www.micechat.com",
+      "www.tokyodisneyresort.co.jp",
+      "www.tokyodisneyresort.jp",
+      "x.com"
+    ],
+    "trackerHits": [],
+    "pages": [
+      {
+        "path": "index.html",
+        "title": "ディズニーのBGS資料集｜ランド・シーのバックグラウンドストーリー — BGS Chronicles"
+      },
+      {
+        "path": "archives.html",
+        "title": "資料室｜BGS Archives — BGS Chronicles"
+      },
+      {
+        "path": "bgs-americanwaterfront.html",
+        "title": "アメリカンウォーターフロントのBGS｜線路と灯りが語る港町 — BGS Chronicles"
+      },
+      {
+        "path": "bgs-bb.html",
+        "title": "美女と野獣エリアのBGS｜野獣の城の6つの部屋とベルの村の蹄鉄 — BGS Chronicles"
+      },
+      {
+        "path": "bgs-btm.html",
+        "title": "ビッグサンダー・マウンテンのBGS｜金鉱の歴史と鉱夫が使ったベル — BGS Chronicles"
+      },
+      {
+        "path": "bgs-electricalparade.html",
+        "title": "エレクトリカルパレードの歴史と2027年のリニューアル — BGS Chronicles"
+      },
+      {
+        "path": "bgs-fs.html",
+        "title": "ファンタジースプリングスのBGS｜精霊の泉の伝説とダッチェスの招待状 — BGS Chronicles"
+      },
+      {
+        "path": "bgs-genesis.html",
+        "title": "物語が紡ぐ、ディズニーパークの歴史｜世界のパークとBGSの進化史 — BGS Chronicles"
+      },
+      {
+        "path": "bgs-haunted.html",
+        "title": "ホーンテッドマンションのBGS｜千人目を待つ館 — BGS Chronicles"
+      },
+      {
+        "path": "bgs-indy.html",
+        "title": "インディ・ジョーンズ・アドベンチャーのBGS｜クリスタルスカルの魔宮と若さの泉 — BGS Chronicles"
+      },
+      {
+        "path": "bgs-jungle-cruise.html",
+        "title": "ジャングルクルーズのBGS｜密林をめぐる探険と船長たちの物語 — BGS Chronicles"
+      },
+      {
+        "path": "bgs-miracosta.html",
+        "title": "ホテルミラコスタのBGS｜ザンビーニ家が旅人を迎えた港 — BGS Chronicles"
+      },
+      {
+        "path": "bgs-mysterious-island.html",
+        "title": "ミステリアスアイランドのBGS｜ネモ船長の秘密基地と火山島の暮らし — BGS Chronicles"
+      },
+      {
+        "path": "bgs-origins.html",
+        "title": "東京ディズニーシー誕生史｜ポート・ディズニーから灯台、アクアスフィアまで — BGS Chronicles"
+      },
+      {
+        "path": "bgs-portdiscovery.html",
+        "title": "ポートディスカバリーのBGS｜アクアトピアの仕組みとストームライダーの歴史 — BGS Chronicles"
+      },
+      {
+        "path": "bgs-raging.html",
+        "title": "レイジングスピリッツのBGS｜火と水の神々、発掘現場に残るハイタワーの痕跡 — BGS Chronicles"
+      },
+      {
+        "path": "bgs-sea.html",
+        "title": "ディズニーのS.E.A.（探険家・冒険家学会）とは｜メンバーと世界の拠点 — BGS Chronicles"
+      },
+      {
+        "path": "bgs-sindbad.html",
+        "title": "シンドバッド・ストーリーブック・ヴォヤッジの歴史｜チャンドゥと音楽が彩る船旅 — BGS Chronicles"
+      },
+      {
+        "path": "bgs-sm.html",
+        "title": "スプラッシュ・マウンテンのBGS｜大洪水とうさぎどん、クリッターカントリーの暮らし — BGS Chronicles"
+      },
+      {
+        "path": "bgs-smallworld.html",
+        "title": "イッツ・ア・スモールワールドの歴史｜1964年の万博から東京の船旅へ — BGS Chronicles"
+      },
+      {
+        "path": "bgs-soarin.html",
+        "title": "ソアリンのBGS｜カメリア・ファルコと東京の飛行博物館の物語 — BGS Chronicles"
+      },
+      {
+        "path": "bgs-spatial-epic.html",
+        "title": "東京ディズニーシーの8つのテーマポート｜港ごとの時代と背景ストーリー — BGS Chronicles"
+      },
+      {
+        "path": "bgs-ss-columbia.html",
+        "title": "S.S.コロンビア号のBGS｜大西洋を渡る黄金時代の豪華客船 — BGS Chronicles"
+      },
+      {
+        "path": "bgs-tdlhistory.html",
+        "title": "東京ディズニーランド開園の歴史｜浦安の埋め立てから1983年の開園まで — BGS Chronicles"
+      },
+      {
+        "path": "bgs-tl.html",
+        "title": "トゥモローランドのBGS｜スペース・マウンテンからスター・ツアーズまで — BGS Chronicles"
+      },
+      {
+        "path": "bgs-tot.html",
+        "title": "タワー・オブ・テラーのストーリーとBGS｜シリキの呪いとホテル・ハイタワー — BGS Chronicles"
+      },
+      {
+        "path": "bgs-world-of-dreams.html",
+        "title": "東京ディズニーランドの7つのテーマランドのBGS・歴史 — BGS Chronicles"
+      },
+      {
+        "path": "bgs-worldbazaar.html",
+        "title": "ワールドバザールのBGS｜ガラス屋根の理由と2階の窓に刻まれた名前 — BGS Chronicles"
+      },
+      {
+        "path": "changes.html",
+        "title": "変遷の記録｜BGS Archive of Changes — BGS Chronicles"
+      },
+      {
+        "path": "cinderella-castle.html",
+        "title": "東京ディズニーランドのシンデレラ城｜遠近法と城内の回廊、かつての冒険 — BGS Chronicles"
+      },
+      {
+        "path": "connections.html",
+        "title": "S.E.A. をめぐる相関図｜BGS Connections — BGS Chronicles"
+      },
+      {
+        "path": "google08d8e25bd674c0c8.html",
+        "title": "google08d8e25bd674c0c8.html"
+      },
+      {
+        "path": "profile.html",
+        "title": "運営者てる（teru_luce_）のプロフィール — BGS Chronicles"
+      },
+      {
+        "path": "sites.html",
+        "title": "BGS ChroniclesとDisney Discovery｜ディズニーの物語を読むサイト案内"
+      },
+      {
+        "path": "timeline.html",
+        "title": "年表｜BGS Timeline — BGS Chronicles"
+      },
+      {
+        "path": "World bazaar.html",
+        "title": "ワールドバザールのBGS（背景設定）｜東京ディズニーランド — BGS Chronicles"
+      }
+    ]
+  }
+]

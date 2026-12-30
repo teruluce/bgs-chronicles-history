@@ -1,0 +1,1018 @@
+{
+  "repoUrl": "https://github.com/teruluce/disney-bgs",
+  "totalCommits": 1087,
+  "firstCommitDate": "2026-05-25 18:37:58",
+  "lastCommitDate": "2026-12-29 20:32:29",
+  "monthlyCommits": [
+    {
+      "month": "2026-05",
+      "count": 260
+    },
+    {
+      "month": "2026-06",
+      "count": 84
+    },
+    {
+      "month": "2026-07",
+      "count": 13
+    },
+    {
+      "month": "2026-08",
+      "count": 4
+    },
+    {
+      "month": "2026-09",
+      "count": 4
+    },
+    {
+      "month": "2026-10",
+      "count": 443
+    },
+    {
+      "month": "2026-11",
+      "count": 179
+    },
+    {
+      "month": "2026-12",
+      "count": 100
+    }
+  ],
+  "transitions": [
+    {
+      "fromId": "f96301ce",
+      "toId": "e5e5fe00",
+      "commitsBetween": 3,
+      "added": 1,
+      "modified": 1,
+      "deleted": 0,
+      "keyChanges": [
+        {
+          "status": "M",
+          "file": "index.html"
+        }
+      ]
+    },
+    {
+      "fromId": "e5e5fe00",
+      "toId": "ddb0a807",
+      "commitsBetween": 6,
+      "added": 3,
+      "modified": 1,
+      "deleted": 0,
+      "keyChanges": [
+        {
+          "status": "M",
+          "file": "index.html"
+        }
+      ]
+    },
+    {
+      "fromId": "ddb0a807",
+      "toId": "b29d4040",
+      "commitsBetween": 4,
+      "added": 1,
+      "modified": 1,
+      "deleted": 0,
+      "keyChanges": [
+        {
+          "status": "A",
+          "file": "bgs-tot.html"
+        },
+        {
+          "status": "M",
+          "file": "index.html"
+        }
+      ]
+    },
+    {
+      "fromId": "b29d4040",
+      "toId": "160833bd",
+      "commitsBetween": 30,
+      "added": 4,
+      "modified": 2,
+      "deleted": 0,
+      "keyChanges": [
+        {
+          "status": "A",
+          "file": "bgs-sindbad.html"
+        },
+        {
+          "status": "M",
+          "file": "bgs-tot.html"
+        },
+        {
+          "status": "M",
+          "file": "index.html"
+        },
+        {
+          "status": "A",
+          "file": "profile.html"
+        }
+      ]
+    },
+    {
+      "fromId": "160833bd",
+      "toId": "522ed061",
+      "commitsBetween": 167,
+      "added": 37,
+      "modified": 4,
+      "deleted": 0,
+      "keyChanges": [
+        {
+          "status": "A",
+          "file": "bgs-bb.html"
+        },
+        {
+          "status": "A",
+          "file": "bgs-btm.html"
+        },
+        {
+          "status": "A",
+          "file": "bgs-fs.html"
+        },
+        {
+          "status": "A",
+          "file": "bgs-haunted.html"
+        },
+        {
+          "status": "A",
+          "file": "bgs-indy.html"
+        },
+        {
+          "status": "A",
+          "file": "bgs-raging.html"
+        },
+        {
+          "status": "A",
+          "file": "bgs-sea.html"
+        },
+        {
+          "status": "M",
+          "file": "bgs-sindbad.html"
+        },
+        {
+          "status": "A",
+          "file": "bgs-sm.html"
+        },
+        {
+          "status": "A",
+          "file": "bgs-soarin.html"
+        },
+        {
+          "status": "A",
+          "file": "bgs-spatial-epic.html"
+        },
+        {
+          "status": "A",
+          "file": "bgs-tl.html"
+        },
+        {
+          "status": "M",
+          "file": "bgs-tot.html"
+        },
+        {
+          "status": "A",
+          "file": "google08d8e25bd674c0c8.html"
+        },
+        {
+          "status": "M",
+          "file": "index.html"
+        },
+        {
+          "status": "M",
+          "file": "profile.html"
+        }
+      ]
+    },
+    {
+      "fromId": "522ed061",
+      "toId": "99edf07b",
+      "commitsBetween": 52,
+      "added": 11,
+      "modified": 7,
+      "deleted": 0,
+      "keyChanges": [
+        {
+          "status": "M",
+          "file": "bgs-btm.html"
+        },
+        {
+          "status": "M",
+          "file": "bgs-fs.html"
+        },
+        {
+          "status": "M",
+          "file": "bgs-haunted.html"
+        },
+        {
+          "status": "M",
+          "file": "bgs-sea.html"
+        },
+        {
+          "status": "M",
+          "file": "bgs-sm.html"
+        },
+        {
+          "status": "A",
+          "file": "bgs-smallworld.html"
+        },
+        {
+          "status": "A",
+          "file": "bgs-tdlhistory.html"
+        },
+        {
+          "status": "M",
+          "file": "bgs-tl.html"
+        },
+        {
+          "status": "M",
+          "file": "index.html"
+        }
+      ]
+    },
+    {
+      "fromId": "99edf07b",
+      "toId": "752da1cb",
+      "commitsBetween": 30,
+      "added": 9,
+      "modified": 6,
+      "deleted": 0,
+      "keyChanges": [
+        {
+          "status": "M",
+          "file": "bgs-bb.html"
+        },
+        {
+          "status": "M",
+          "file": "bgs-haunted.html"
+        },
+        {
+          "status": "M",
+          "file": "bgs-sm.html"
+        },
+        {
+          "status": "M",
+          "file": "bgs-smallworld.html"
+        },
+        {
+          "status": "M",
+          "file": "bgs-tdlhistory.html"
+        },
+        {
+          "status": "A",
+          "file": "cinderella-castle.html"
+        },
+        {
+          "status": "M",
+          "file": "index.html"
+        }
+      ]
+    },
+    {
+      "fromId": "752da1cb",
+      "toId": "f3038630",
+      "commitsBetween": 287,
+      "added": 23,
+      "modified": 59,
+      "deleted": 5,
+      "keyChanges": [
+        {
+          "status": "A",
+          "file": "World bazaar.html"
+        },
+        {
+          "status": "M",
+          "file": "bgs-bb.html"
+        },
+        {
+          "status": "M",
+          "file": "bgs-btm.html"
+        },
+        {
+          "status": "A",
+          "file": "bgs-electricalparade.html"
+        },
+        {
+          "status": "M",
+          "file": "bgs-fs.html"
+        },
+        {
+          "status": "M",
+          "file": "bgs-haunted.html"
+        },
+        {
+          "status": "M",
+          "file": "bgs-indy.html"
+        },
+        {
+          "status": "M",
+          "file": "bgs-raging.html"
+        },
+        {
+          "status": "M",
+          "file": "bgs-sea.html"
+        },
+        {
+          "status": "M",
+          "file": "bgs-sindbad.html"
+        },
+        {
+          "status": "M",
+          "file": "bgs-sm.html"
+        },
+        {
+          "status": "M",
+          "file": "bgs-smallworld.html"
+        },
+        {
+          "status": "M",
+          "file": "bgs-soarin.html"
+        },
+        {
+          "status": "M",
+          "file": "bgs-spatial-epic.html"
+        },
+        {
+          "status": "M",
+          "file": "bgs-tdlhistory.html"
+        },
+        {
+          "status": "M",
+          "file": "bgs-tl.html"
+        },
+        {
+          "status": "M",
+          "file": "bgs-tot.html"
+        },
+        {
+          "status": "A",
+          "file": "bgs-worldbazaar.html"
+        },
+        {
+          "status": "M",
+          "file": "cinderella-castle.html"
+        },
+        {
+          "status": "M",
+          "file": "index.html"
+        },
+        {
+          "status": "A",
+          "file": "mobile.css"
+        },
+        {
+          "status": "M",
+          "file": "profile.html"
+        },
+        {
+          "status": "A",
+          "file": "sites.html"
+        }
+      ]
+    },
+    {
+      "fromId": "f3038630",
+      "toId": "32c33643",
+      "commitsBetween": 204,
+      "added": 90,
+      "modified": 69,
+      "deleted": 0,
+      "keyChanges": [
+        {
+          "status": "A",
+          "file": "archive.css"
+        },
+        {
+          "status": "A",
+          "file": "article-layout.css"
+        },
+        {
+          "status": "M",
+          "file": "bgs-bb.html"
+        },
+        {
+          "status": "M",
+          "file": "bgs-btm.html"
+        },
+        {
+          "status": "M",
+          "file": "bgs-electricalparade.html"
+        },
+        {
+          "status": "M",
+          "file": "bgs-fs.html"
+        },
+        {
+          "status": "A",
+          "file": "bgs-genesis.html"
+        },
+        {
+          "status": "M",
+          "file": "bgs-haunted.html"
+        },
+        {
+          "status": "M",
+          "file": "bgs-indy.html"
+        },
+        {
+          "status": "A",
+          "file": "bgs-mysterious-island.html"
+        },
+        {
+          "status": "A",
+          "file": "bgs-origins.html"
+        },
+        {
+          "status": "A",
+          "file": "bgs-portdiscovery.html"
+        },
+        {
+          "status": "M",
+          "file": "bgs-raging.html"
+        },
+        {
+          "status": "M",
+          "file": "bgs-sea.html"
+        },
+        {
+          "status": "M",
+          "file": "bgs-sindbad.html"
+        },
+        {
+          "status": "M",
+          "file": "bgs-sm.html"
+        },
+        {
+          "status": "M",
+          "file": "bgs-smallworld.html"
+        },
+        {
+          "status": "M",
+          "file": "bgs-soarin.html"
+        },
+        {
+          "status": "M",
+          "file": "bgs-spatial-epic.html"
+        },
+        {
+          "status": "M",
+          "file": "bgs-tdlhistory.html"
+        },
+        {
+          "status": "M",
+          "file": "bgs-tl.html"
+        },
+        {
+          "status": "M",
+          "file": "bgs-tot.html"
+        },
+        {
+          "status": "M",
+          "file": "bgs-worldbazaar.html"
+        },
+        {
+          "status": "M",
+          "file": "cinderella-castle.html"
+        },
+        {
+          "status": "A",
+          "file": "desktop-article.css"
+        },
+        {
+          "status": "A",
+          "file": "desktop-smallworld.css"
+        },
+        {
+          "status": "A",
+          "file": "desktop-tl.css"
+        },
+        {
+          "status": "A",
+          "file": "desktop.css"
+        },
+        {
+          "status": "M",
+          "file": "index.html"
+        },
+        {
+          "status": "M",
+          "file": "mobile.css"
+        },
+        {
+          "status": "A",
+          "file": "print-notes.css"
+        },
+        {
+          "status": "M",
+          "file": "profile.html"
+        },
+        {
+          "status": "A",
+          "file": "site-components.css"
+        },
+        {
+          "status": "A",
+          "file": "site.js"
+        }
+      ]
+    },
+    {
+      "fromId": "32c33643",
+      "toId": "9a8e3c53",
+      "commitsBetween": 97,
+      "added": 48,
+      "modified": 47,
+      "deleted": 2,
+      "keyChanges": [
+        {
+          "status": "M",
+          "file": "archive.css"
+        },
+        {
+          "status": "M",
+          "file": "article-layout.css"
+        },
+        {
+          "status": "M",
+          "file": "bgs-bb.html"
+        },
+        {
+          "status": "M",
+          "file": "bgs-btm.html"
+        },
+        {
+          "status": "M",
+          "file": "bgs-electricalparade.html"
+        },
+        {
+          "status": "M",
+          "file": "bgs-fs.html"
+        },
+        {
+          "status": "M",
+          "file": "bgs-genesis.html"
+        },
+        {
+          "status": "M",
+          "file": "bgs-haunted.html"
+        },
+        {
+          "status": "M",
+          "file": "bgs-indy.html"
+        },
+        {
+          "status": "A",
+          "file": "bgs-miracosta.html"
+        },
+        {
+          "status": "M",
+          "file": "bgs-mysterious-island.html"
+        },
+        {
+          "status": "M",
+          "file": "bgs-origins.html"
+        },
+        {
+          "status": "M",
+          "file": "bgs-portdiscovery.html"
+        },
+        {
+          "status": "M",
+          "file": "bgs-raging.html"
+        },
+        {
+          "status": "M",
+          "file": "bgs-sea.html"
+        },
+        {
+          "status": "M",
+          "file": "bgs-sindbad.html"
+        },
+        {
+          "status": "M",
+          "file": "bgs-sm.html"
+        },
+        {
+          "status": "M",
+          "file": "bgs-smallworld.html"
+        },
+        {
+          "status": "M",
+          "file": "bgs-soarin.html"
+        },
+        {
+          "status": "M",
+          "file": "bgs-spatial-epic.html"
+        },
+        {
+          "status": "M",
+          "file": "bgs-tdlhistory.html"
+        },
+        {
+          "status": "M",
+          "file": "bgs-tl.html"
+        },
+        {
+          "status": "M",
+          "file": "bgs-tot.html"
+        },
+        {
+          "status": "M",
+          "file": "bgs-worldbazaar.html"
+        },
+        {
+          "status": "M",
+          "file": "cinderella-castle.html"
+        },
+        {
+          "status": "M",
+          "file": "desktop-article.css"
+        },
+        {
+          "status": "M",
+          "file": "desktop-smallworld.css"
+        },
+        {
+          "status": "M",
+          "file": "desktop-tl.css"
+        },
+        {
+          "status": "M",
+          "file": "desktop.css"
+        },
+        {
+          "status": "A",
+          "file": "disneysea-reading.css"
+        },
+        {
+          "status": "A",
+          "file": "home.css"
+        },
+        {
+          "status": "M",
+          "file": "index.html"
+        },
+        {
+          "status": "A",
+          "file": "land-reading.css"
+        },
+        {
+          "status": "M",
+          "file": "profile.html"
+        },
+        {
+          "status": "A",
+          "file": "reading.css"
+        },
+        {
+          "status": "M",
+          "file": "site-components.css"
+        },
+        {
+          "status": "M",
+          "file": "sites.html"
+        }
+      ]
+    },
+    {
+      "fromId": "9a8e3c53",
+      "toId": "20b514c2",
+      "commitsBetween": 160,
+      "added": 323,
+      "modified": 51,
+      "deleted": 1,
+      "keyChanges": [
+        {
+          "status": "A",
+          "file": "archives.html"
+        },
+        {
+          "status": "A",
+          "file": "bgs-americanwaterfront.html"
+        },
+        {
+          "status": "M",
+          "file": "bgs-bb.html"
+        },
+        {
+          "status": "M",
+          "file": "bgs-btm.html"
+        },
+        {
+          "status": "M",
+          "file": "bgs-electricalparade.html"
+        },
+        {
+          "status": "M",
+          "file": "bgs-fs.html"
+        },
+        {
+          "status": "M",
+          "file": "bgs-genesis.html"
+        },
+        {
+          "status": "M",
+          "file": "bgs-haunted.html"
+        },
+        {
+          "status": "M",
+          "file": "bgs-indy.html"
+        },
+        {
+          "status": "A",
+          "file": "bgs-jungle-cruise.html"
+        },
+        {
+          "status": "M",
+          "file": "bgs-miracosta.html"
+        },
+        {
+          "status": "M",
+          "file": "bgs-mysterious-island.html"
+        },
+        {
+          "status": "M",
+          "file": "bgs-origins.html"
+        },
+        {
+          "status": "M",
+          "file": "bgs-portdiscovery.html"
+        },
+        {
+          "status": "M",
+          "file": "bgs-raging.html"
+        },
+        {
+          "status": "M",
+          "file": "bgs-sea.html"
+        },
+        {
+          "status": "M",
+          "file": "bgs-sindbad.html"
+        },
+        {
+          "status": "M",
+          "file": "bgs-sm.html"
+        },
+        {
+          "status": "M",
+          "file": "bgs-smallworld.html"
+        },
+        {
+          "status": "M",
+          "file": "bgs-soarin.html"
+        },
+        {
+          "status": "M",
+          "file": "bgs-spatial-epic.html"
+        },
+        {
+          "status": "A",
+          "file": "bgs-ss-columbia.html"
+        },
+        {
+          "status": "M",
+          "file": "bgs-tdlhistory.html"
+        },
+        {
+          "status": "M",
+          "file": "bgs-tl.html"
+        },
+        {
+          "status": "M",
+          "file": "bgs-tot.html"
+        },
+        {
+          "status": "A",
+          "file": "bgs-world-of-dreams.html"
+        },
+        {
+          "status": "M",
+          "file": "bgs-worldbazaar.html"
+        },
+        {
+          "status": "M",
+          "file": "cinderella-castle.html"
+        },
+        {
+          "status": "A",
+          "file": "connections.html"
+        },
+        {
+          "status": "D",
+          "file": "desktop-smallworld.css"
+        },
+        {
+          "status": "M",
+          "file": "home.css"
+        },
+        {
+          "status": "M",
+          "file": "index.html"
+        },
+        {
+          "status": "M",
+          "file": "profile.html"
+        },
+        {
+          "status": "A",
+          "file": "reading-help.js"
+        },
+        {
+          "status": "M",
+          "file": "reading.css"
+        },
+        {
+          "status": "A",
+          "file": "research.css"
+        },
+        {
+          "status": "A",
+          "file": "research.js"
+        },
+        {
+          "status": "M",
+          "file": "site-components.css"
+        },
+        {
+          "status": "M",
+          "file": "site.js"
+        },
+        {
+          "status": "M",
+          "file": "sites.html"
+        }
+      ]
+    },
+    {
+      "fromId": "20b514c2",
+      "toId": "12b6298d",
+      "commitsBetween": 46,
+      "added": 45,
+      "modified": 57,
+      "deleted": 0,
+      "keyChanges": [
+        {
+          "status": "M",
+          "file": "archives.html"
+        },
+        {
+          "status": "A",
+          "file": "article-tools.js"
+        },
+        {
+          "status": "M",
+          "file": "bgs-americanwaterfront.html"
+        },
+        {
+          "status": "M",
+          "file": "bgs-bb.html"
+        },
+        {
+          "status": "M",
+          "file": "bgs-btm.html"
+        },
+        {
+          "status": "M",
+          "file": "bgs-electricalparade.html"
+        },
+        {
+          "status": "M",
+          "file": "bgs-fs.html"
+        },
+        {
+          "status": "M",
+          "file": "bgs-genesis.html"
+        },
+        {
+          "status": "M",
+          "file": "bgs-haunted.html"
+        },
+        {
+          "status": "M",
+          "file": "bgs-indy.html"
+        },
+        {
+          "status": "M",
+          "file": "bgs-jungle-cruise.html"
+        },
+        {
+          "status": "M",
+          "file": "bgs-miracosta.html"
+        },
+        {
+          "status": "M",
+          "file": "bgs-mysterious-island.html"
+        },
+        {
+          "status": "M",
+          "file": "bgs-origins.html"
+        },
+        {
+          "status": "M",
+          "file": "bgs-portdiscovery.html"
+        },
+        {
+          "status": "M",
+          "file": "bgs-raging.html"
+        },
+        {
+          "status": "M",
+          "file": "bgs-sea.html"
+        },
+        {
+          "status": "M",
+          "file": "bgs-sindbad.html"
+        },
+        {
+          "status": "M",
+          "file": "bgs-sm.html"
+        },
+        {
+          "status": "M",
+          "file": "bgs-smallworld.html"
+        },
+        {
+          "status": "M",
+          "file": "bgs-soarin.html"
+        },
+        {
+          "status": "M",
+          "file": "bgs-spatial-epic.html"
+        },
+        {
+          "status": "M",
+          "file": "bgs-ss-columbia.html"
+        },
+        {
+          "status": "M",
+          "file": "bgs-tdlhistory.html"
+        },
+        {
+          "status": "M",
+          "file": "bgs-tl.html"
+        },
+        {
+          "status": "M",
+          "file": "bgs-tot.html"
+        },
+        {
+          "status": "M",
+          "file": "bgs-world-of-dreams.html"
+        },
+        {
+          "status": "M",
+          "file": "bgs-worldbazaar.html"
+        },
+        {
+          "status": "A",
+          "file": "changes.html"
+        },
+        {
+          "status": "M",
+          "file": "cinderella-castle.html"
+        },
+        {
+          "status": "A",
+          "file": "citations.js"
+        },
+        {
+          "status": "A",
+          "file": "connections.css"
+        },
+        {
+          "status": "M",
+          "file": "connections.html"
+        },
+        {
+          "status": "A",
+          "file": "home-index.css"
+        },
+        {
+          "status": "M",
+          "file": "home.css"
+        },
+        {
+          "status": "M",
+          "file": "index.html"
+        },
+        {
+          "status": "M",
+          "file": "reading-help.js"
+        },
+        {
+          "status": "M",
+          "file": "reading.css"
+        },
+        {
+          "status": "A",
+          "file": "record-index.css"
+        },
+        {
+          "status": "M",
+          "file": "research.css"
+        }
+      ]
+    }
+  ]
+}
