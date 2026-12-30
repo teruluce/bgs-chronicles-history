@@ -2,6 +2,7 @@ import {spawn} from 'node:child_process';
 import {once} from 'node:events';
 import {mkdir, readFile, writeFile} from 'node:fs/promises';
 import path from 'node:path';
+import {removeJpegMetadata} from './jpeg-metadata.mjs';
 
 const origin = 'http://127.0.0.1:4174';
 const server = spawn(process.execPath, ['server.ts'], {
@@ -29,7 +30,9 @@ async function exportResponse(route, filename, snapshotHtml = false) {
     await writeFile(destination, secured === html ? '<head>' + meta + '</head>' + html : secured);
     return;
   }
-  await writeFile(destination, Buffer.from(await response.arrayBuffer()));
+  const bytes = Buffer.from(await response.arrayBuffer());
+  const jpeg = response.headers.get('content-type')?.startsWith('image/jpeg');
+  await writeFile(destination, jpeg ? removeJpegMetadata(bytes) : bytes);
 }
 
 try {
