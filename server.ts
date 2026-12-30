@@ -452,7 +452,7 @@ function startServer(): Promise<void> {
   });
 
   return new Promise((resolve) => {
-    app.listen(PORT, '0.0.0.0', () => {
+    app.listen(PORT, process.env.HOST || '0.0.0.0', () => {
       console.log(`BGS Chronicles Development Archive (prod) running at http://0.0.0.0:${PORT}`);
       resolve();
     });

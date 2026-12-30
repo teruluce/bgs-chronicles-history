@@ -12,6 +12,9 @@ import type {
   ReflectionsStore,
 } from './types/archive';
 
+const pages = import.meta.env.MODE === 'pages';
+const reflectionsKey = 'bgs-chronicles-history:reflections';
+
 const EMPTY_REFLECTIONS: ReflectionsStore = {
   preface: '',
   updatedAt: '',
@@ -35,11 +38,14 @@ export default function App() {
   useEffect(() => {
     let cancelled = false;
     Promise.all([
-      fetch('/api/archive/catalog').then((r) => {
+      fetch(pages ? `${import.meta.env.BASE_URL}api/archive/catalog.json` : '/api/archive/catalog').then((r) => {
         if (!r.ok) throw new Error('アーカイブ目録の取得に失敗しました。');
         return r.json() as Promise<{catalog: ArchiveSnapshot[]; gitStats: GitStats}>;
       }),
-      fetch('/api/reflections')
+      pages ? Promise.resolve().then(() => {
+        const saved = localStorage.getItem(reflectionsKey);
+        return saved ? JSON.parse(saved) as ReflectionsStore : EMPTY_REFLECTIONS;
+      }).catch(() => EMPTY_REFLECTIONS) : fetch('/api/reflections')
         .then((r) => (r.ok ? (r.json() as Promise<ReflectionsStore>) : EMPTY_REFLECTIONS))
         .catch(() => EMPTY_REFLECTIONS),
     ])
@@ -68,6 +74,10 @@ export default function App() {
 
   const persistReflections = useCallback(async (next: ReflectionsStore) => {
     setReflections(next);
+    if (pages) {
+      localStorage.setItem(reflectionsKey, JSON.stringify(next));
+      return;
+    }
     const res = await fetch('/api/reflections', {
       method: 'PUT',
       headers: {'Content-Type': 'application/json'},

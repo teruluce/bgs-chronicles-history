@@ -72,9 +72,11 @@ export function SnapshotFrame({
     if (viewMode !== 'source') return;
     let cancelled = false;
     setSourceState({loading: true, error: null, data: null});
-    fetch(
-      `/api/archive/source/${encodeURIComponent(snapshot.id)}?path=${encodeURIComponent(pagePath)}`,
-    )
+    const encodedPath = pagePath.split('/').map(encodeURIComponent).join('/');
+    const sourceUrl = import.meta.env.MODE === 'pages'
+      ? `${import.meta.env.BASE_URL}api/archive/source/${snapshot.id}/${encodedPath}.json`
+      : `/api/archive/source/${encodeURIComponent(snapshot.id)}?path=${encodeURIComponent(pagePath)}`;
+    fetch(sourceUrl)
       .then(async (res) => {
         if (!res.ok) {
           const payload = (await res.json().catch(() => ({}))) as {error?: string};
@@ -99,7 +101,7 @@ export function SnapshotFrame({
     .split('/')
     .map((seg) => encodeURIComponent(seg))
     .join('/');
-  const iframeSrc = `/archive-site/${snapshot.id}/${encodedPath}?r=${reloadNonce}`;
+  const iframeSrc = `${import.meta.env.BASE_URL}archive-site/${snapshot.id}/${encodedPath}?r=${reloadNonce}`;
 
   const missingOnCurrentPage = snapshot.missingAssets.filter(
     (m) => m.page === pagePath,

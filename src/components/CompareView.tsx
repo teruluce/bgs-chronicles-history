@@ -63,9 +63,10 @@ export function CompareView({
     if (!leftSnap || !rightSnap) return;
     let cancelled = false;
     setDiffLoading(true);
-    fetch(
-      `/api/archive/diff?from=${encodeURIComponent(leftSnap.id)}&to=${encodeURIComponent(rightSnap.id)}`,
-    )
+    const diffUrl = import.meta.env.MODE === 'pages'
+      ? `${import.meta.env.BASE_URL}api/archive/diff/${leftSnap.id}/${rightSnap.id}.json`
+      : `/api/archive/diff?from=${encodeURIComponent(leftSnap.id)}&to=${encodeURIComponent(rightSnap.id)}`;
+    fetch(diffUrl)
       .then((r) => (r.ok ? r.json() : null))
       .then((data: DiffReport | null) => {
         if (!cancelled) setDiff(data);
